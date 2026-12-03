@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>🐳OceanRise | 📷Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Gallery Page Specific CSS -->
+    <style>
+        /* 1. Gallery heading */
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+            font-size: 52px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+        }
+
+        /* 2. Subtitle */
+        main > p {
+            text-align: center;
+            font-size: 24px;
+            color: white;
+            text-shadow: 1px 1px 6px rgba(0,0,100,0.5);
+            padding: 6px 16px;
+            border-radius: 6px;
+            display: table;
+            margin:0 auto 20px auto;
+        }
+
+        /* 3. Card cursor pointer */
+        .card {
+            cursor: pointer;
+        }
+
+        /* 4. Modal background */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        /* 5. Modal content box */
+        .modal-content {
+            background-color: white;
+            margin: 10% auto;
+            padding: 20px;
+            width: 50%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* 6. Modal image */
+        .modal-content img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        /* 7. Close button */
+        .modal-content button {
+            background-color: deepskyblue;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h1>Ocean Gallery</h1>
+        <p>Click on any image to learn more</p>
+         <br><br>
+         <br><br>
+        <!-- GALLERY GRID -->
+        <div class="card-grid">
+
+            <!-- Image 1 -->
+            <div class="card" onclick="openModal('modal1')">
+                <img src="images/ocean.jpg" alt="Ocean pollution" />
+                <div class="card-body">
+                    <h2>Ocean Pollution</h2>
+                </div>
+            </div>
+
+            <!-- Image 2 -->
+            <div class="card" onclick="openModal('modal2')">
+                <img src="images/coral.jpg" alt="Coral reef" />
+                <div class="card-body">
+                    <h2>Coral Reefs</h2>
+                </div>
+            </div>
+
+            <!-- Image 3 -->
+            <div class="card" onclick="openModal('modal3')">
+                <img src="images/fish.jpg" alt="Marine fish" />
+                <div class="card-body">
+                    <h2>Marine Life</h2>
+                </div>
+            </div>
+
+            <!-- Image 4 -->
+            <div class="card" onclick="openModal('modal4')">
+                <img src="images/beach.jpg" alt="Beach cleanup" />
+                <div class="card-body">
+                    <h2>Beach Cleanup</h2>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+    <!-- MODAL POPUPS -->
+
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal('modal1')">❌ Close</button>
+            <img src="images/ocean.jpg" alt="Ocean pollution" />
+            <h3>Ocean Pollution</h3>
+            <p>Plastic waste and chemicals are destroying our oceans. Over 8 million tons of plastic enter the ocean every year.</p>
+            <!-- User Customisation -->
+            <div>
+                <p><strong>Customise View:</strong></p>
+
+                <!-- Colour change -->
+                <button onclick="changeColour('modal1', 'lightblue')">Blue</button>
+                <button onclick="changeColour('modal1', 'lightgreen')">Green</button>
+                <button onclick="changeColour('modal1', 'white')">White</button>
+
+                <!-- Font change -->
+                <button onclick="changeFont('modal1', 'Arial')">Arial</button>
+                <button onclick="changeFont('modal1', 'Georgia')">Georgia</button>
+                <button onclick="changeFont('modal1', 'Courier New')">Courier</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal('modal2')">❌ Close</button>
+            <img src="images/coral.jpg" alt="Coral reef" />
+            <h3>Coral Reefs</h3>
+            <p>Coral reefs support 25% of all marine life. Rising sea temperatures are causing coral bleaching worldwide.</p>
+            <!-- User Customisation -->
+            <div>
+                <p><strong>Customise View:</strong></p>
+
+                <!-- Colour change -->
+                <button onclick="changeColour('modal2', 'lightblue')">Blue</button>
+                <button onclick="changeColour('modal2', 'lightgreen')">Green</button>
+                <button onclick="changeColour('modal2', 'white')">White</button>
+
+                <!-- Font change -->
+                <button onclick="changeFont('modal2', 'Arial')">Arial</button>
+                <button onclick="changeFont('modal2', 'Georgia')">Georgia</button>
+                <button onclick="changeFont('modal2', 'Courier New')">Courier</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal('modal3')">❌ Close</button>
+            <img src="images/fish.jpg" alt="Marine fish" />
+            <h3>Marine Life</h3>
+            <p>Millions of marine animals are affected by pollution and overfishing every single year.</p>
+            <!-- User Customisation -->
+            <div>
+                <p><strong>Customise View:</strong></p>
+
+                <!-- Colour change -->
+                <button onclick="changeColour('modal3', 'lightblue')">Blue</button>
+                <button onclick="changeColour('modal3', 'lightgreen')">Green</button>
+                <button onclick="changeColour('modal3', 'white')">White</button>
+
+                <!-- Font change -->
+                <button onclick="changeFont('modal3', 'Arial')">Arial</button>
+                <button onclick="changeFont('modal3', 'Georgia')">Georgia</button>
+                <button onclick="changeFont('modal3', 'Courier New')">Courier</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal('modal4')">❌ Close</button>
+            <img src="images/beach.jpg" alt="Beach cleanup" />
+            <h3>Beach Cleanup</h3>
+            <p>Beach cleanups help remove thousands of kilograms of waste from our coastlines every year.</p>
+            <!-- User Customisation -->
+            <div>
+                <p><strong>Customise View:</strong></p>
+
+                <!-- Colour change -->
+                <button onclick="changeColour('modal4', 'lightblue')">Blue</button>
+                <button onclick="changeColour('modal4', 'lightgreen')">Green</button>
+                <button onclick="changeColour('modal4', 'white')">White</button>
+
+                <!-- Font change -->
+                <button onclick="changeFont('modal4', 'Arial')">Arial</button>
+                <button onclick="changeFont('modal4', 'Georgia')">Georgia</button>
+                <button onclick="changeFont('modal4', 'Courier New')">Courier</button>
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // Open Modal
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "block";
+        }
+
+        // Close Modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.className === "modal") {
+                event.target.style.display = "none";
+            }
+            
+        }
+
+
+
+
+       // Change colour
+        function changeColour(modalId, colour) {
+            var modal = document.getElementById(modalId);
+            var content = modal.getElementsByClassName("modal-content")[0];
+            content.style.backgroundColor = colour;
+        }
+
+        // Change font
+        function changeFont(modalId, font) {
+            var modal = document.getElementById(modalId);
+            var content = modal.getElementsByClassName("modal-content")[0];
+            content.style.fontFamily = font;
+        }
+
+    </script>
+
+</body>
+</html>

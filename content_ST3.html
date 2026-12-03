@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>🐳OceanRise | 🐢Marine Animals</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+
+        /* Section configuration */
+        section p {
+            color: white;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.9);
+            background-color: rgba(0,0,0,0.45);
+            padding: 10px;
+            border-radius: 6px;
+        }
+
+        /* Section headings style */
+        section h2 {
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+            background-color: rgba(0,60,110,0.65);
+            padding: 8px 16px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        /* style for navigation on this page*/
+        .page-nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            margin: 0 0 30px 0;
+            padding: 0;
+        }
+
+        .page-nav ul li a {
+            background-color: deepskyblue;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .page-nav ul li a:hover {
+            background-color: steelblue;
+        }
+
+        /* Section image ratio */
+        section img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid lightblue;
+            padding-bottom: 20px;
+        }
+
+        /* "Go to Top" button*/
+        #top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: darkblue;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 5px;
+            font-size: 14px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+        }
+
+        #top:hover {
+            background-color: steelblue;
+        }
+
+        .fact-box {
+            background-color: rgba(255,255,255,0.92);
+            color: darkblue;
+            border-left: 5px solid deepskyblue;
+            padding: 12px 16px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-bottom: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h1>Marine Animals</h1>
+
+        <!-- INTERNAL NAVIGATION -->
+        <nav class="page-nav" aria-label="On this page">
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#what-is">What Makes a Species Endangered?</a></li>
+                <li><a href="#species">Species at Risk</a></li>
+                <li><a href="#causes">Causes of Decline</a></li>
+                <li><a href="#conservation">Conservation Efforts</a></li>
+                <li><a href="#help">How Students Can Help</a></li>
+            </ul>
+        </nav>
+
+        <!-- SECTION 1 - Introduction -->
+        <section id="intro">
+            <h2>Introduction</h2>
+            <img src="images/sea_turtle.jpg" alt="Endangered sea turtle swimming near a reef" />
+            <p>Beneath the surface of every ocean, thousands of species are quietly disappearing.
+            From sea turtles to sharks to coral itself, marine life is under growing pressure from
+            human activity. This page looks at what "endangered" actually means for ocean species,
+            which animals are most at risk, why it's happening, and what is being done — and can
+            still be done — to protect them, in line with SDG 14: Life Below Water.</p>
+        </section>
+
+        <!-- SECTION 2 - What Makes a Species Endangered -->
+        <section id="what-is">
+            <h2>What Makes a Species Endangered?</h2>
+            <img src="images/hawksbill_turtle.jpg" alt="Hawksbill turtle close-up" />
+            <p>A species is classed as endangered when its population has declined so sharply that
+            it faces a high risk of extinction in the near future. Conservation bodies such as the
+            IUCN assess factors like population size, rate of decline, geographic range, and
+            habitat quality to assign a species to a risk category, ranging from "vulnerable"
+            through to "critically endangered." For marine animals, slow reproduction rates often
+            make recovery especially difficult once numbers start to fall.</p>
+            <div class="fact-box">More than 1,550 marine species are currently listed as threatened
+            with extinction on the IUCN Red List.</div>
+        </section>
+
+        <!-- SECTION 3 - Species at Risk -->
+        <section id="species">
+            <h2>Species at Risk</h2>
+            <img src="images/hammerhead_shark.jpg" alt="Hammerhead shark swimming in open water" />
+            <p>Some of the ocean's most recognisable animals are among its most threatened. Sea
+            turtles, including the hawksbill and leatherback, are hunted for their shells and eggs
+            and are frequently caught in fishing gear. Several shark species, such as the
+            hammerhead, are declining rapidly due to demand for shark fin products. Vaquita
+            porpoises, found only in a small area of the Gulf of California, number fewer than a
+            handful of individuals, making them one of the most endangered marine mammals on
+            Earth. Coral reefs, home to a quarter of all marine species, are also collapsing under
+            warming and acidifying seas.</p>
+        </section>
+
+        <!-- SECTION 4 - Causes of Decline -->
+        <section id="causes">
+            <h2>Causes of Decline</h2>
+            <img src="images/plastic_ocean.jpg" alt="Plastic debris floating in the ocean" />
+            <p>Marine species face threats from multiple directions at once. Habitat loss from
+            coastal development and destructive fishing practices destroys breeding and feeding
+            grounds. Bycatch — the accidental capture of non-target species in fishing nets — kills
+            large numbers of turtles, dolphins and sharks every year. Rising ocean temperatures and
+            acidification, driven by climate change, are bleaching coral reefs and disrupting food
+            chains, while plastic pollution and chemical run-off add further pressure on already
+            weakened populations.</p>
+        </section>
+
+        <!-- SECTION 5 - Conservation Efforts -->
+        <section id="conservation">
+            <h2>Conservation Efforts</h2>
+            <img src="images/marine_protected_area.jpg" alt="Divers monitoring a marine protected area" />
+            <p>Progress is possible when conservation action is sustained. Marine protected areas
+            give vulnerable species safe space to feed and breed away from fishing and shipping
+            traffic. Turtle-excluder devices and modified fishing gear reduce bycatch significantly.
+            International agreements, such as those restricting the trade of endangered species,
+            help curb demand for products like shark fin and turtle shell. Long-running breeding
+            and rewilding programmes have already helped some populations, including certain
+            whale species, begin to recover.</p>
+        </section>
+
+        <!-- SECTION 6 - How Students Can Help -->
+        <section id="help">
+            <h2>How Students Can Help</h2>
+            <img src="images/beach_cleanup_students.jpg" alt="Students taking part in a beach cleanup" />
+            <p>You don't need to work in marine biology to make a difference. Reducing single-use
+            plastic, supporting organisations that fund conservation research, and avoiding
+            products made from shark, turtle or coral all help ease pressure on threatened species.
+            Taking part in local beach cleanups, reporting sightings of injured or entangled marine
+            animals, and simply sharing accurate information with friends and family can all
+            contribute to giving endangered marine species a better chance of survival.</p>
+        </section>
+
+        <!-- GO TO TOP BUTTON -->
+        <a href="#top" id="top">↑ Top</a>
+
+    </main>
+
+    <!-- FOOTER  -->
+    <footer>
+
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+
+    </footer>
+</body>
+</html>

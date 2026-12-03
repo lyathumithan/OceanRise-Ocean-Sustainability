@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>💻Page Editor | 🧑‍🎓Student 2</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        /* Page Editor background */
+        body {
+            background-image: none;
+            background-color: lightblue;
+        }
+
+        /* 1. Page heading */
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: darkblue;
+            font-size: 40px;
+        }
+
+        /* 2. Internal navigation */
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* 3. Internal navigation links - main only */
+        main nav ul li a {
+            background-color: deepskyblue;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 5px;
+        }
+
+        /* 4. Section spacing */
+        section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid lightblue;
+            padding-bottom: 20px;
+        }
+
+        /* 5. Table style */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        /* 6. Table header */
+        th {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+
+        /* 7. Table cells */
+        td {
+            padding: 8px 10px;
+            font-size: 14px;
+            color: black;
+        }
+
+        /* 8. Go to Top button */
+        #top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: darkblue;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 5px;
+        }
+
+        /* All text dark */
+        main p, main h2, main h3, main ul li {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h1>Page Editor — Student 2</h1>
+        <p><strong>Name:</strong> Sanujan</p>
+        <p><strong>Student ID:</strong> 20242157</p>
+        <p><strong>Role:</strong> Splash Screen, Action Impact Simulator, Content Page</p>
+
+        <!-- Student Photo -->
+        <img src="images/student2.jpeg"
+             alt="Sanujan - Student 2"
+             style="width:200px; height:200px; border-radius:50%; object-fit:cover; border: 4px solid deepskyblue;" /> <br>
+               <br>
+        <!-- Internal Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#splash">Splash Screen</a></li>
+                <li><a href="#ais">Action Simulator</a></li>
+                <li><a href="#content">Content Page</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+                <li><a href="#accessibility">Accessibility</a></li>
+                <li><a href="#janet">JANET Compliance</a></li>
+                <li><a href="#meetings">Group Meetings</a></li>
+                <li><a href="#references">References</a></li>
+            </ul>
+        </nav>
+
+        <!-- SECTION 1 - Overview -->
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>I am Student 2 in this group project. My responsibilities
+            include creating the Splash Screen, the Action Impact Simulator
+            page, and my individual Content Page for the OceanRise website
+            based on SDG 14: Life Below Water.</p>
+
+            <h3>Completed Pages / Tasks:</h3>
+            <ul>
+                <li>Splash Screen (splash.html)</li>
+                <li>Action Impact Simulator (ais.html)</li>
+                <li>Content Page — Coral Reefs (content_ST2.html)</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 2 - Splash Screen -->
+        <section id="splash">
+            <h2>Splash Screen</h2>
+            <p>The Splash Screen is the first page users see when they visit
+            the OceanRise website. It introduces the website and automatically
+            redirects to the Home Page after 4 seconds.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;meta http-equiv="refresh"&gt; — Auto redirect after 4 seconds</li>
+                <li>&lt;div class="overlay"&gt; — Full screen overlay</li>
+                <li>&lt;h1&gt; — Website title</li>
+                <li>&lt;p class="mission"&gt; — Mission statement</li>
+                <li>&lt;ul&gt; — Group members list</li>
+                <li>&lt;div class="loader"&gt; — CSS loading animation</li>
+                <li>&lt;p id="countdown"&gt; — JavaScript countdown timer</li>
+                <li>&lt;button&gt; — Skip Intro button</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Full screen background image with overlay</li>
+                <li>CSS loader animation using keyframes</li>
+                <li>Centred layout using flexbox</li>
+                <li>Colour scheme consistent with the rest of the site</li>
+            </ul>
+
+            <h3>JavaScript Features:</h3>
+            <ul>
+                <li>setInterval() — countdown timer updates every second</li>
+                <li>skipIntro() — immediately redirects to home.html</li>
+                <li>clearInterval() — stops timer when skip is clicked</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>The splash screen creates a strong first impression and
+            introduces the website's purpose before users enter the main
+            content. The skip button respects users who want to proceed
+            immediately.</p>
+
+            <a href="splash.html" target="_blank" class="btn">View Splash Screen</a>
+            <a href="validation_ST2.html#splash" class="btn">View Validation</a>
+        </section>
+
+        <!-- SECTION 3 - Action Impact Simulator -->
+        <section id="ais">
+            <h2>Action Impact Simulator</h2>
+            <p>The Action Impact Simulator allows users to select actions
+            related to SDG 14 and see their combined impact score. The
+            background changes based on the impact level achieved.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — Contains logo and navigation bar</li>
+                <li>&lt;main&gt; — Contains action cards and feedback section</li>
+                <li>&lt;div class="cards"&gt; — Grid of 6 action cards</li>
+                <li>&lt;div class="card" data-impact=""&gt; — Each action card</li>
+                <li>&lt;div id="feedback"&gt; — Impact score display area</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>CSS Grid — action cards in responsive grid layout</li>
+                <li>Transition on cards — smooth hover and select animation</li>
+                <li>.card.selected — visual style for selected cards</li>
+                <li>Background image — changes based on impact level</li>
+            </ul>
+
+            <h3>JavaScript Features:</h3>
+            <ul>
+                <li>Click event listeners — select and deselect cards</li>
+                <li>data-impact attribute — reads impact points from HTML</li>
+                <li>updateImpactLevel() — calculates Low/Medium/High level</li>
+                <li>changeBackground() — changes background image by level</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>The card-based layout makes it easy for users to browse and
+            select actions. The background image change gives immediate
+            visual feedback on the user's combined impact level.</p>
+
+            <a href="ais.html" target="_blank" class="btn">View Action Simulator</a>
+            <a href="validation_ST2.html#ais" class="btn">View Validation</a>
+        </section>
+
+        <!-- SECTION 4 - Content Page -->
+        <section id="content">
+            <h2>Content Page</h2>
+            <p>The Content Page covers Coral Reefs — their importance,
+            the threats they face, and what can be done to protect them.
+            It includes 5 sections with images and internal navigation.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — Contains logo and navigation bar</li>
+                <li>&lt;main&gt; — Contains all content sections</li>
+                <li>&lt;section id=""&gt; — Each topic as a separate section</li>
+                <li>&lt;nav&gt; — Internal navigation links at top</li>
+                <li>&lt;a id="topButton"&gt; — Go to Top button</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Position fixed — Go to Top button always visible</li>
+                <li>Border bottom — separates each section</li>
+                <li>Object fit cover — images fill each section properly</li>
+                <li>rgba background — text readable over background image</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>Internal navigation links allow users to jump directly to
+            a specific section. The Go to Top button makes navigation easy
+            on a long page.</p>
+
+            <a href="content_ST2.html" target="_blank" class="btn">View Content Page</a>
+            <a href="validation_ST2.html#content" class="btn">View Validation</a>
+        </section>
+
+        <!-- SECTION 5 - Challenges -->
+        <section id="challenges">
+            <h2>Challenges and Lessons Learned</h2>
+
+            <h3>Challenge 1 — CSS Loader Animation</h3>
+            <p>Creating a smooth CSS loading animation for the splash screen
+            took several attempts. I used CSS keyframes to animate a spinning
+            circle that acts as a loading indicator.</p>
+
+            <h3>Challenge 2 — Background Image Changes</h3>
+            <p>Making the background image change dynamically based on impact
+            score required careful use of JavaScript to update the body style
+            property without conflicting with the CSS file.</p>
+
+            <h3>Challenge 3 — Card Selection Logic</h3>
+            <p>Ensuring cards could be deselected as well as selected required
+            a toggle approach using classList. I also had to make sure the
+            impact score decreased correctly when a card was deselected.</p>
+
+            <h3>Lessons Learned:</h3>
+            <ul>
+                <li>Plan JavaScript logic before writing code</li>
+                <li>Test toggle behaviour carefully</li>
+                <li>CSS keyframes are powerful for simple animations</li>
+                <li>Use data attributes to store values in HTML elements</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 6 - Accessibility -->
+        <section id="accessibility">
+            <h2>Accessibility Considerations</h2>
+
+            <p>Accessibility was considered across all three of my pages.</p>
+
+            <h3>Techniques Used:</h3>
+            <ul>
+                <li>Alt text — All images include meaningful alternative text</li>
+                <li>Semantic HTML — Used proper tags like &lt;header&gt;,
+                &lt;nav&gt;, &lt;main&gt;, &lt;section&gt; and &lt;footer&gt;</li>
+                <li>Colour contrast — Dark blue and white provide clear contrast</li>
+                <li>Keyboard navigation — Navigation bar links are accessible
+                using keyboard</li>
+                <li>Skip button — Allows users to bypass the splash screen</li>
+            </ul>
+
+            <h3>Why This Matters:</h3>
+            <p>Accessibility ensures that all users, including those with
+            disabilities, can access and use the website effectively.</p>
+        </section>
+
+        <!-- SECTION 7 - JANET Compliance -->
+        <section id="janet">
+            <h2>JANET Compliance</h2>
+
+            <p>All pages I created comply with JANET regulations for
+            web page publication.</p>
+
+            <h3>How Pages Comply:</h3>
+            <ul>
+                <li>Appropriate Content — All content is educational and
+                related to SDG 14. No offensive material is included</li>
+                <li>External Resources — All images are royalty-free and
+                properly referenced</li>
+                <li>Academic Integrity — All content is original and written
+                by me. Nothing is copied from other websites</li>
+                <li>Professional Conduct — Pages maintain a professional
+                and respectful tone throughout</li>
+                <li>Privacy — No personal data is collected or stored</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 8 - Group Meetings -->
+        <section id="meetings">
+            <h2>Group Meetings and Contribution Log</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Meeting</th>
+                    <th>Date</th>
+                    <th>Format</th>
+                    <th>Objective</th>
+                    <th>Attended</th>
+                    <th>My Contribution</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>14 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Agree SDG and assign roles</td>
+                    <td>Yes</td>
+                    <td>Agreed to take responsibility
+                    for Splash Screen and Action Simulator</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>18 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Agree colour scheme and design</td>
+                    <td>Yes</td>
+                    <td>Agreed with darkblue and deepskyblue
+                    colour palette</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>22 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Share template and CSS with team</td>
+                    <td>Yes</td>
+                    <td>Received shared template from Student 1
+                    and confirmed it worked correctly</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>25 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Progress review</td>
+                    <td>Yes</td>
+                    <td>Completed Splash Screen with countdown
+                    timer and skip button</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>28 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Content review</td>
+                    <td>Yes</td>
+                    <td>Completed Action Impact Simulator and
+                    Content Page on Coral Reefs</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>01 Jul 2026</td>
+                    <td>Online</td>
+                    <td>Final check and validation</td>
+                    <td>Yes</td>
+                    <td>Completed Page Editor and validated
+                    all pages with W3C validator</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- SECTION 9 - References -->
+        <section id="references">
+            <h2>References</h2>
+
+            <ul>
+                <li>Lecture Notes — 4COSC011W Web Design and Development,
+                IIT Sri Lanka, 2026</li>
+                <li>W3Schools — HTML, CSS and JavaScript Tutorials.
+                Available at: www.w3schools.com</li>
+                <li>Unsplash — Royalty free images.
+                Available at: www.unsplash.com</li>
+                <li>United Nations — Life Below Water (SDG 14).
+                Available at: www.un.org/sustainabledevelopment</li>
+                <li>W3C Validator — HTML Validation Tool.
+                Available at: validator.w3.org</li>
+            </ul>
+        </section>
+
+        <!-- GO TO TOP -->
+        <a href="#" id="top">↑ Top</a>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+
+    </footer>
+</body>
+</html>

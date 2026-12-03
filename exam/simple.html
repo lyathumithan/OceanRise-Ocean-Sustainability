@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Engagement Week - Employability Support Fair</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navigation */
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav a {
+            padding: 10px;
+            background-color: blue;
+            color: white;
+        }
+
+        nav a:hover {
+            background-color: green;
+        }
+
+        /* Main */
+
+        main {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section {
+            margin: 20px;
+            padding: 10px;
+        }
+
+        /* Image */
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* Table */
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        /* Form */
+
+        fieldset {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        legend {
+            background-color: lightblue;
+            padding: 5px;
+        }
+
+        input, select, textarea {
+            padding: 5px;
+            border: 1px solid black;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border: 2px solid blue;
+        }
+
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            padding: 8px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: blue;
+        }
+
+        footer {
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+<header>
+
+    <h1>Engagement Week - Employability Support Fair</h1>
+
+    <p>
+        Boost your career confidence and connect with industry
+        professionals during Engagement Week!
+    </p>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#schedule">Event Schedule</a></li>
+            <li><a href="#book">Book Your Place</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About the Event</h2>
+
+        <p>
+            The Employability Support Fair is part of Engagement Week
+            and is designed to help students prepare for placements,
+            internships, and graduate careers.
+        </p>
+
+        <p>This year's event includes:</p>
+
+        <ul>
+            <li>CV and cover letter workshops</li>
+            <li>LinkedIn profile reviews</li>
+            <li>Mock interviews with industry professionals</li>
+            <li>Networking opportunities with employers</li>
+        </ul>
+
+        <p>
+            <strong>Date:</strong>
+            Wednesday 12<sup>th</sup> March, 2025
+        </p>
+
+        <p><strong>Time:</strong> 11:00 AM - 3:00 PM</p>
+
+        <p><strong>Location:</strong> Cavendish Campus Atrium</p>
+
+        <img src="careersfairs.jpg"
+             alt="Students at a career fair">
+
+    </section>
+
+
+    <!-- SCHEDULE -->
+
+    <section id="schedule">
+
+        <h2>Event Schedule</h2>
+
+        <p>
+            Here is the schedule of sessions taking place during the day:
+        </p>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Department / Service</th>
+                    <th>Session</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td rowspan="2">Careers Team</td>
+                    <td>CV Workshop</td>
+                    <td>11:00 AM</td>
+                </tr>
+
+                <tr>
+                    <td>Interview Skills Session</td>
+                    <td>12:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Industry Panel</td>
+                    <td>Employer Q&A</td>
+                    <td>1:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Alumni Office</td>
+                    <td>Graduate Success Stories</td>
+                    <td>2:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td colspan="3">
+                        <i>
+                            All sessions are free for registered students.
+                            Please bring your student ID.
+                        </i>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+    <!-- BOOKING -->
+
+    <section id="book">
+
+        <h2>Book Your Place</h2>
+
+        <p>
+            Ready to enhance your employability skills?
+            Reserve your place at Engagement Week today!
+        </p>
+
+        <form action="mailto:w1234567@westminster.ac.uk">
+
+            <fieldset>
+
+                <legend>Event Registration</legend>
+
+                <label for="name">Name:</label>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       required>
+
+                <br><br>
+
+
+                <label for="email">Email:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+                <br><br>
+
+
+                <label for="student">Student ID:</label>
+                <input type="text"
+                       id="student"
+                       name="student"
+                       required>
+
+                <br><br>
+
+
+                <label for="course">Course:</label>
+                <input type="text"
+                       id="course"
+                       name="course">
+
+                <br><br>
+
+
+                <label for="year">Year of Study:</label>
+
+                <select id="year" name="year">
+                    <option>Please select</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                </select>
+
+                <br><br>
+
+
+                <p>Session Preference:</p>
+
+                <input type="radio"
+                       id="morning"
+                       name="session">
+
+                <label for="morning">
+                    Morning sessions
+                </label>
+
+                <br>
+
+
+                <input type="radio"
+                       id="afternoon"
+                       name="session">
+
+                <label for="afternoon">
+                    Afternoon sessions
+                </label>
+
+                <br>
+
+
+                <input type="radio"
+                       id="full"
+                       name="session">
+
+                <label for="full">
+                    Full day
+                </label>
+
+                <br><br>
+
+
+                <label for="comments">Comments:</label>
+
+                <br>
+
+                <textarea
+                    id="comments"
+                    name="comments"
+                    placeholder="Enter your comments">
+                </textarea>
+
+                <br><br>
+
+
+                <input type="reset" value="Reset">
+
+                <input type="submit" value="Submit">
+
+            </fieldset>
+
+        </form>
+
+    </section>
+
+
+    <!-- EXTERNAL LINK -->
+
+    <p>
+        <a href="https://careerzone.westminster.ac.uk/unauth"
+           target="_blank">
+            University Careers Service
+        </a>
+    </p>
+
+    <!-- EMAIL LINK -->
+
+    <p>
+        <a href="mailto:careers@westminster.ac.uk">
+            careers@westminster.ac.uk
+        </a>
+    </p>
+
+</main>
+
+
+<footer>
+
+    <p>&copy; 2025 University Employability Services</p>
+
+    <p>Last updated: February 2025</p>
+
+    <p>
+        For more information visit www.westminster.ac.uk
+        or email
+        <a href="mailto:careers@westminster.ac.uk">
+            careers@westminster.ac.uk
+        </a>
+    </p>
+
+</footer>
+
+</body>
+</html>

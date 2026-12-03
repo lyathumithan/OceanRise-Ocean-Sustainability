@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>🐳OceanRise | 🏠Home</title>
+    <link rel="stylesheet" href="style.css" />
+
+    
+    <style>
+       
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            font-size: 52px;
+        }
+
+        /* Background image */
+        body {
+            background-image: url('images/bg.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        /* 2. Subtitle style */
+        main > p {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 30px;
+            color:white;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+            font-size: 24px;
+        }
+
+        /* 3. Section heading */
+        section h2 {
+            margin-bottom: 20px;
+            color: white;
+            background-color: rgba(0, 0, 100, 0.6);
+            padding: 10px 20px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        /* 4. Card hover effect */
+        .card:hover {
+            border: 2px solid deepskyblue;
+        }
+
+        /* 5. Button style for gallery */
+        .card .btn {
+            margin-top: 10px;
+            display: block;
+            text-align: center;
+        }
+
+        /* Section subtitle */
+        section > p {
+            color: white;
+            background-color: rgba(0, 0, 100, 0.5);
+            padding: 6px 16px;
+            border-radius: 6px;
+            display: table;
+            margin-top: 0px;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h1>Welcome to OceanRise</h1>
+        <p>Join our mission to protect Life Below Water </p>
+       
+       
+        <!-- 3 CARDS -->
+        <section>
+            <h2>Why Ocean Life Matters</h2>
+
+            <div class="card-grid">
+
+                <!-- Card 1 -->
+                <div class="card">
+                    <img src="images/ocean.jpg" alt="Ocean pollution" />
+                    <div class="card-body">
+                        <h3>Our Oceans Are in Danger</h3>
+                        <p>Pollution and climate change are destroying marine life every day.</p>
+                        <ul class="card-list">
+                            <li>Reduce plastic usage</li>
+                            <li>Support clean ocean campaigns</li>
+                            <li>Avoid buying endangered seafood</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <img src="images/coral.jpg" alt="Coral reef" />
+                    <div class="card-body">
+                        <h3>Coral Reefs Are Disappearing</h3>
+                        <p>50% of coral reefs have been lost due to rising sea temperatures.</p>
+                        <ul class="card-list">
+                            <li>Use reef-safe sunscreen</li>
+                            <li>Reduce carbon footprint</li>
+                            <li>Donate to reef restoration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <img src="images/fish.jpg" alt="Marine fish" />
+                    <div class="card-body">
+                        <h3>Marine Life Needs Us</h3>
+                        <p>Millions of marine animals are affected by human activities each year.</p>
+                        <ul class="card-list">
+                            <li>Participate in beach cleanups</li>
+                            <li>Spread ocean awareness</li>
+                            <li>Support marine protection laws</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- INTERACTIVE GALLERY -->
+        <section>
+            <h2>Explore Our Content</h2>
+            <p>Click on each topic to learn more</p>
+
+            <div class="card-grid">
+
+                <!-- Student 1 -->
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Ocean Pollution</h3>
+                        <p>Learn how pollution affects marine life.</p>
+                        <a href="content_ST1.html" class="btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Student 2 -->
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Coral Reefs</h3>
+                        <p>Discover the importance of coral reefs.</p>
+                        <a href="content_ST2.html" class="btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Student 3 -->
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Marine Animals</h3>
+                        <p>Explore endangered marine species.</p>
+                        <a href="content_ST3.html" class="btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Student 4 -->
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Ocean Conservation</h3>
+                        <p>Ways we can protect our oceans.</p>
+                        <a href="content_ST4.html" class="btn">Read More</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+    <span>© 2026 OceanRise</span>
+    <span>Life Below Water</span>
+</div>
+
+    </footer>
+</body>
+</html>

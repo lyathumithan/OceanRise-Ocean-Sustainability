@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>💻Page Editor | 🧑‍🎓Student 3</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+
+        /* Page Editor background */
+        body {
+            background-image: none;
+            background-color: lightblue;
+        }
+
+        /* 1. Page heading */
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: black;
+            font-size: 40px;
+        }
+
+        /* 2. Internal navigation */
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* 3. Internal navigation links */
+         main nav ul li a {
+            background-color: deepskyblue;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 5px;
+        }
+
+        /* 4. Section spacing */
+        section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid lightblue;
+            padding-bottom: 20px;
+        }
+
+        /* 5. Table style */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        /* 6. Table header */
+        th {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+
+        /* 7. Table cells */
+        td {
+            padding: 8px 10px;
+            font-size: 14px;
+        }
+
+        /* 8. Go to Top button */
+        #top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: darkblue;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 5px;
+        }
+
+        /* All text black */
+        main p {
+            color: black;
+        }
+
+        /* Headings black */
+        main h2 {
+            color: black;
+        }
+
+        main h3 {
+            color: black;
+        }
+
+        /* List items black */
+        main ul li {
+            color: black;
+        }
+
+        /* Table cells black */
+        td {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- Student Name and Role -->
+        <h1>Page Editor — Student 3</h1>
+        <p><strong>Name:</strong>Nishra</p>
+        <p><strong>Student ID:</strong>20242069</p>
+        <p><strong>Role:</strong> Feedback &amp; Program Directory, Team Page, Content Page</p>
+
+        <!-- Student Photo -->
+        <img src="images/student3.jpeg"
+             alt="Nishra - Student 3"
+             style="width:200px; height:200px; border-radius:50%; object-fit:cover; border: 4px solid deepskyblue;" /> <br>
+
+           <br>
+        <!-- Internal Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#feedback">Feedback Page</a></li>
+                <li><a href="#team">Team Page</a></li>
+                <li><a href="#content">Content Page</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+                <li><a href="#accessibility">Accessibility</a></li>
+                <li><a href="#janet">JANET Compliance</a></li>
+                <li><a href="#meetings">Group Meetings</a></li>
+                <li><a href="#references">References</a></li>
+            </ul>
+        </nav>
+
+        <!-- SECTION 1 - Overview -->
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>I am Student 3 in this group project. My responsibilities
+            include creating the Feedback &amp; Program Directory page, the
+            Team page, and my individual Content Page for the OceanRise
+            website based on SDG 14: Life Below Water.</p>
+
+            <h3>Completed Pages / Tasks:</h3>
+            <ul>
+                <li>Feedback &amp; Program Directory Page (feedback.html)</li>
+                <li>Team Page (team.html)</li>
+                <li>Content Page (content_ST3.html)</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 2 - Feedback Page -->
+        <section id="feedback">
+            <h2>Feedback &amp; Program Directory Page</h2>
+            <p>The Feedback page lets visitors browse local conservation
+            programmes, see ratings and reviews from previous participants,
+            and submit their own feedback through an interactive form.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — Contains logo and navigation bar</li>
+                <li>&lt;main&gt; — Contains the three page sections</li>
+                <li>&lt;section&gt; — Separates programmes, reviews and the form</li>
+                <li>&lt;fieldset&gt; / &lt;legend&gt; — Groups form fields into
+                "Personal Details" and "Feedback Details"</li>
+                <li>&lt;footer&gt; — Contains links to page editors and validation</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Flexbox with overflow-x — used for the scrollable programme
+                card strip</li>
+                <li>Hover effects — programme buttons darken on hover</li>
+                <li>Embedded CSS — page-specific rules for cards, reviews and
+                the form, without changing the Global CSS</li>
+                <li>Colour scheme — darkblue and deepskyblue, consistent with
+                the rest of the site</li>
+            </ul>
+
+            <h3>JavaScript Features:</h3>
+            <ul>
+                <li>Live character counter — updates as the user types in the
+                message textarea</li>
+                <li>Custom form validation — checks name, email format and
+                phone format before allowing submission</li>
+                <li>Inline error messages — appear next to the relevant field
+                when validation fails</li>
+                <li>Submission confirmation — shows a "Thank you" message and
+                resets the form once validation passes</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>A horizontally scrollable card layout was used for the
+            programme directory so several programmes could be browsed
+            without taking over the whole page. Grouping the form with
+            fieldsets makes the form easier to scan and more accessible for
+            screen reader users, who hear each group's purpose announced.</p>
+
+            <a href="feedback.html" target="_blank" class="btn">View Feedback Page</a>
+            <a href="validation_ST3.html#feedback" class="btn">View Validation</a>
+        </section>
+
+
+        <!-- SECTION 3 - Team Page -->
+        <section id="team">
+            <h2>Team Page</h2>
+            <p>The Team page introduces the four members of the group and
+            their individual roles. Hovering over or focusing on a member's
+            photo reveals more detail about their contribution.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — Contains logo and navigation bar</li>
+                <li>&lt;main&gt; — Contains the team member grid</li>
+                <li>&lt;div class="team-member" tabindex="0"&gt; — Each
+                member's card, made focusable for keyboard users</li>
+                <li>&lt;div class="team-details"&gt; — Expandable details
+                panel inside each card</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Flexbox — used for the team member grid layout</li>
+                <li>max-height transition — expands the hidden details panel
+                smoothly on hover</li>
+                <li>:hover and :focus-within — trigger the reveal for both
+                mouse and keyboard users</li>
+                <li>box-shadow on :focus-within — gives a clear visible focus
+                state</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>The interaction was built entirely with CSS, as this page did
+            not require JavaScript. Using :focus-within alongside :hover
+            meant keyboard users get the same expandable detail as mouse
+            users, which was important for accessibility.</p>
+
+            <a href="team.html" target="_blank" class="btn">View Team Page</a>
+            <a href="validation_ST3.html#team" class="btn">View Validation</a>
+        </section>
+
+
+        <!-- SECTION 4 - Content Page -->
+        <section id="content">
+            <h2>Content Page</h2>
+            <p>The Content Page provides detailed information about
+            endangered marine species and why they are at risk. It includes
+            6 sections with images and internal navigation.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — Contains logo and navigation bar</li>
+                <li>&lt;main&gt; — Contains all content sections</li>
+                <li>&lt;section id=""&gt; — Each topic as a separate section</li>
+                <li>&lt;nav&gt; — Internal navigation links at top</li>
+                <li>&lt;a href="#top"&gt; — Go to Top button</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Position fixed — Go to Top button always visible</li>
+                <li>Border bottom — separates each section</li>
+                <li>Object fit cover — images fill each section properly</li>
+                <li>Flexbox — internal navigation links layout</li>
+                <li>rgba background on text — keeps paragraphs readable over
+                the fixed background image</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>Internal navigation links help users jump straight to a
+            species or topic they're interested in without scrolling through
+            the whole page. The Go to Top button makes it easy to return to
+            the top after reading.</p>
+
+            <a href="content_ST3.html" target="_blank" class="btn">View Content Page</a>
+            <a href="validation_ST3.html#content" class="btn">View Validation</a>
+        </section>
+
+
+        <!-- SECTION 5 - Challenges -->
+        <section id="challenges">
+            <h2>Challenges and Lessons Learned</h2>
+
+            <h3>Challenge 1 — Form Validation</h3>
+            <p>Getting the error messages to appear next to the correct
+            field, rather than all in one place, took some trial and error.
+            I fixed this by giving each error message its own &lt;span&gt;
+            with a matching id, then targeting it directly in JavaScript
+            instead of using a single shared error box.</p>
+
+            <h3>Challenge 2 — Keyboard Accessibility on the Team Page</h3>
+            <p>My first version of the Team page only revealed details on
+            :hover, which meant keyboard-only users couldn't access them at
+            all. I resolved this by adding tabindex="0" to each team member
+            block and combining :hover with :focus-within in the CSS.</p>
+
+            <h3>Challenge 3 — Scrollable Programme Cards on Mobile</h3>
+            <p>The horizontally scrolling programme section looked fine on
+            desktop but felt awkward to scroll on smaller screens. I adjusted
+            the card width and added padding so the scroll gesture felt more
+            natural on touch devices.</p>
+
+            <h3>Lessons Learned:</h3>
+            <ul>
+                <li>Always test interactive features with keyboard-only
+                navigation, not just a mouse</li>
+                <li>Give every error message its own target element rather
+                than reusing one</li>
+                <li>Test scrollable sections on a smaller viewport early,
+                not at the end</li>
+                <li>Comment CSS and JavaScript clearly so teammates can
+                follow the logic</li>
+            </ul>
+        </section>
+
+
+        <!-- SECTION 6 - Accessibility -->
+        <section id="accessibility">
+            <h2>Accessibility Considerations</h2>
+
+            <p>Accessibility was an important consideration throughout the
+            development of all three of my pages.</p>
+
+            <h3>Techniques Used:</h3>
+            <ul>
+                <li>Alt text — All images on the Feedback, Team and Content
+                pages include meaningful alternative text for screen
+                readers</li>
+                <li>Semantic HTML — Used proper tags like &lt;header&gt;,
+                &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;fieldset&gt;
+                and &lt;footer&gt;</li>
+                <li>Labelled form fields — Every input on the Feedback form
+                has an associated &lt;label&gt;</li>
+                <li>Keyboard access — tabindex="0" and :focus-within make the
+                Team page's expandable details reachable without a mouse</li>
+                <li>Colour contrast — Dark blue and white colours provide
+                clear contrast for readability</li>
+            </ul>
+
+            <h3>Why This Matters:</h3>
+            <p>Accessibility ensures that all users, including those with
+            disabilities, can access and use the website effectively.
+            Fieldsets and labels in particular help screen reader users
+            understand what each part of the feedback form is asking for.</p>
+        </section>
+
+
+        <!-- SECTION 7 - JANET Compliance -->
+        <section id="janet">
+            <h2>JANET Compliance</h2>
+
+            <p>All pages I created for this project comply with JANET
+            regulations for web page publication.</p>
+
+            <h3>How Pages Comply:</h3>
+            <ul>
+                <li>Appropriate Content — All content is educational and
+                related to marine conservation. No offensive or inappropriate
+                material is included</li>
+                <li>External Resources — All images used are royalty-free and
+                properly referenced. No copyrighted material has been used
+                without permission</li>
+                <li>Academic Integrity — All written content is original and
+                written by me. No content has been copied from other
+                websites</li>
+                <li>Professional Conduct — The Feedback form and Team page
+                maintain a professional and respectful tone throughout</li>
+                <li>Privacy — The feedback form does not send data to a real
+                server; no personal data is actually collected or stored</li>
+            </ul>
+        </section>
+
+
+        <!-- SECTION 8 - Group Meetings -->
+        <section id="meetings">
+            <h2>Group Meetings and Contribution Log</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Meeting</th>
+                    <th>Date</th>
+                    <th>Format</th>
+                    <th>Objective</th>
+                    <th>Attended</th>
+                    <th>My Contribution</th>
+                </tr>
+                <tr>
+    <td>1</td>
+    <td>14 Jun 2026</td>
+    <td>Online</td>
+    <td>Agree SDG and assign roles</td>
+    <td>Yes</td>
+    <td>Agreed to take responsibility 
+    for Feedback Page and Team Page</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td>18 Jun 2026</td>
+    <td>Online</td>
+    <td>Agree colour scheme and design</td>
+    <td>Yes</td>
+    <td>Agreed with darkblue and 
+    deepskyblue colour palette</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td>22 Jun 2026</td>
+    <td>Online</td>
+    <td>Share template and CSS with team</td>
+    <td>Yes</td>
+    <td>Received shared template and 
+    confirmed it worked correctly</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td>25 Jun 2026</td>
+    <td>Online</td>
+    <td>Progress review</td>
+    <td>Yes</td>
+    <td>Completed Feedback Page with 
+    form and JavaScript validation</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td>28 Jun 2026</td>
+    <td>Online</td>
+    <td>Content review</td>
+    <td>Yes</td>
+    <td>Completed Team page and 
+    Content Page on Marine Animals</td>
+</tr>
+<tr>
+    <td>6</td>
+    <td>01 Jul 2026</td>
+    <td>Online</td>
+    <td>Final check and validation</td>
+    <td>Yes</td>
+    <td>Completed Page Editor and 
+    validated all pages with W3C</td>
+</tr>
+            </table>
+        </section>
+
+
+        <!-- SECTION 9 - References -->
+        <section id="references">
+            <h2>References</h2>
+
+            <ul>
+                <li>Lecture Notes — 4COSC011W Web Design and Development,
+                IIT Sri Lanka, 2026</li>
+                <li>W3Schools — HTML, CSS and JavaScript Tutorials.
+                Available at: www.w3schools.com</li>
+                <li>istock — Royalty free images.
+                Available at: https://www.istockphoto.com</li>
+                <li>United Nations — Life Below Water.
+                Available at: www.un.org/sustainabledevelopment</li>
+                <li>W3C Validator — HTML Validation Tool.
+                Available at: validator.w3.org</li>
+            </ul>
+        </section>
+
+        <!-- GO TO TOP -->
+        <a href="#" id="top">↑ Top</a>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+
+    </footer>
+</body>
+</html>

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>💻Page Editor | 🧑‍🎓Student 4</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Page Editor Specific CSS -->
+    <style>
+        /* Page Editor background (solid, no image - easier to read) */
+        body {
+            background-image: none;
+            background-color: lightblue;
+        }
+
+        /* 1. Page heading */
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: black;
+            font-size: 40px;
+        }
+
+        /* 2. Internal navigation */
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* 3. Internal navigation links */
+         main nav ul li a {
+            background-color: deepskyblue;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 5px;
+        }
+
+        /* 4. Section spacing */
+        section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid lightblue;
+            padding-bottom: 20px;
+        }
+
+        /* 5. Table style */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        /* 6. Table header */
+        th {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+
+        /* 7. Table cells */
+        td {
+            padding: 8px 10px;
+            font-size: 14px;
+            color: black;
+        }
+
+        /* 8. Go to Top button */
+        #top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: darkblue;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 5px;
+        }
+
+        /* Dark text for readability on the light background */
+        main p, main h2, main h3, main ul li {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- Student Name and Role -->
+        <h1>Page Editor — Student 4</h1>
+        <p><strong>Name:</strong> L.W. Thishakya Nimnadee</p>
+        <p><strong>Student ID:</strong> 20240544</p>
+        <p><strong>Role:</strong> User Profile, Sitemap, Content Page</p>
+         
+
+        <!-- Student Photo -->
+        <img src="images/student4.jpeg"
+             alt="L.W. Thishakya Nimnadee - Student 4"
+             style="width:200px; height:200px; border-radius:50%; object-fit:cover; border: 4px solid deepskyblue;" /> <br>
+               <br>
+             <!-- Internal Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#profile">User Profile</a></li>
+                <li><a href="#sitemap">Sitemap</a></li>
+                <li><a href="#content">Content Page</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+                <li><a href="#accessibility">Accessibility</a></li>
+                <li><a href="#janet">JANET Compliance</a></li>
+                <li><a href="#meetings">Group Meetings</a></li>
+                <li><a href="#references">References</a></li>
+            </ul>
+        </nav>
+
+        <!-- SECTION 1 - Overview -->
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>I am Student 4 in this group project. My responsibilities were to build
+            the User Profile page, the SVG Sitemap page, and my individual Content Page
+            for the OceanRise website based on SDG 14, Life Below Water. I used the shared
+            HTML template and Global CSS created by Student 1 to keep the site consistent.</p>
+
+            <h3>Completed Pages / Tasks:</h3>
+            <ul>
+                <li>User Profile Page (profile.html)</li>
+                <li>Sitemap Page (sitemap.html)</li>
+                <li>Content Page — Ocean Conservation (content_ST4.html)</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 2 - User Profile -->
+        <section id="profile">
+            <h2>User Profile Page</h2>
+            <p>The User Profile page lets visitors build a personal ocean profile step by
+            step using JavaScript prompts instead of an HTML form. It collects details across
+            three steps and shows a live completion indicator.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — shared logo and navigation bar</li>
+                <li>&lt;main&gt; — holds the profile builder interface</li>
+                <li>&lt;div class="profile-panel"&gt; — white card wrapping the controls and output</li>
+                <li>&lt;div class="profile-step"&gt; — one block per step, hidden until completed</li>
+                <li>&lt;button&gt; — Start/Continue, Revisit, and Reset controls</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Embedded CSS — 11 page-specific rules, clearly commented</li>
+                <li>Progress bar built with a track div and a growing fill div</li>
+                <li>Transition on width — smooth animation of the progress bar</li>
+                <li>.hidden helper class — toggled to reveal completed steps</li>
+            </ul>
+
+            <h3>JavaScript Features:</h3>
+            <ul>
+                <li>profile object — stores all nine fields (null means skipped)</li>
+                <li>runStep() — asks each prompt and stores non-empty answers</li>
+                <li>renderProfile() — DOM manipulation to display stored values</li>
+                <li>updateProgress() — counts filled fields and updates the bar/counter</li>
+                <li>Conditional logic — handles step order, skipping, and revisiting</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>Prompts grouped into three logical steps keep the process simple and
+            focused. Skipped answers reduce the completion percentage, and users can
+            revisit any step later — the output and progress update instantly through
+            DOM manipulation, with no page reload.</p>
+
+            <a href="profile.html" target="_blank" class="btn">View User Profile</a>
+            <a href="validation_ST4.html#profile" class="btn">View Validation</a>
+        </section>
+
+        <!-- SECTION 3 - Sitemap -->
+        <section id="sitemap">
+            <h2>Sitemap Page</h2>
+            <p>The Sitemap page shows the structure of the whole website as a graphical
+            tree drawn with Scalable Vector Graphics (SVG). Every page is a clickable node.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — shared logo and navigation bar</li>
+                <li>&lt;main&gt; — holds the responsive SVG diagram</li>
+                <li>&lt;svg viewBox&gt; — the scalable sitemap canvas</li>
+                <li>&lt;a&gt;&lt;rect&gt;&lt;text&gt;&lt;title&gt; — each clickable node</li>
+                <li>&lt;line&gt; — branches connecting parent and child nodes</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>viewBox + width:100% — SVG scales on desktop, tablet and mobile</li>
+                <li>a:hover .node — fill and stroke change on hover</li>
+                <li>a:focus .node — visible highlight for keyboard users</li>
+                <li>pointer-events:none on labels — clicks pass to the link</li>
+            </ul>
+
+            <h3>JavaScript Features:</h3>
+            <ul>
+                <li>None required — native SVG &lt;a&gt; links handle navigation</li>
+                <li>Keyboard access is built in through focusable anchor elements</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>SVG was chosen because it stays sharp at any size and each node can be a
+            real link with an accessible &lt;title&gt;. The parent-to-child branches make
+            the site hierarchy easy to understand at a glance.</p>
+
+            <a href="sitemap.html" target="_blank" class="btn">View Sitemap</a>
+            <a href="validation_ST4.html#sitemap" class="btn">View Validation</a>
+        </section>
+
+        <!-- SECTION 4 - Content Page -->
+        <section id="content">
+            <h2>Content Page</h2>
+            <p>My Content Page covers Ocean Conservation. It has six sections with images,
+            internal navigation, and a Go to Top button.</p>
+
+            <h3>HTML Structure:</h3>
+            <ul>
+                <li>&lt;header&gt; — shared logo and navigation bar</li>
+                <li>&lt;main&gt; — contains all content sections</li>
+                <li>&lt;section id=""&gt; — each topic as a separate section</li>
+                <li>&lt;nav&gt; — internal anchor links at the top</li>
+                <li>&lt;a href="#" id="top"&gt; — Go to Top button</li>
+            </ul>
+
+            <h3>CSS Techniques:</h3>
+            <ul>
+                <li>Position fixed — Go to Top button always visible</li>
+                <li>Border bottom — separates each section</li>
+                <li>Object-fit cover + box-shadow — tidy, styled images</li>
+                <li>Flexbox — internal navigation link layout</li>
+            </ul>
+
+            <h3>Design Rationale:</h3>
+            <p>Anchor links let readers jump straight to a section, and the fixed Go to
+            Top button keeps navigation easy on a long page. The content is original and
+            focuses on realistic conservation actions, matching the action-focused aim of
+            the coursework.</p>
+
+            <a href="content_ST4.html" target="_blank" class="btn">View Content Page</a>
+            <a href="validation_ST4.html#content" class="btn">View Validation</a>
+        </section>
+
+        <!-- SECTION 5 - Challenges -->
+        <section id="challenges">
+            <h2>Challenges and Lessons Learned</h2>
+
+            <h3>Challenge 1 — Skipped Prompts</h3>
+            <p>At first, skipping a prompt still showed an empty field in the profile.
+            I fixed this by storing null for skipped answers and only revealing a step
+            when at least one of its fields is filled.</p>
+
+            <h3>Challenge 2 — SVG Layout</h3>
+            <p>Getting the sitemap nodes and connecting lines to line up neatly was tricky.
+            I planned the coordinates on paper first, then used a viewBox so the whole
+            diagram scales cleanly on any screen size.</p>
+
+            <h3>Challenge 3 — Progress Bar</h3>
+            <p>The completion percentage did not always match the number of answers. I
+            solved this by calculating progress from a single list of nine fields, so the
+            bar and the counter always stay in sync.</p>
+
+            <h3>Lessons Learned:</h3>
+            <ul>
+                <li>Plan layouts before writing code</li>
+                <li>Use one source of truth for calculated values</li>
+                <li>Test JavaScript functions in the browser console</li>
+                <li>Comment code so it is easy to follow later</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 6 - Accessibility -->
+        <section id="accessibility">
+            <h2>Accessibility Considerations</h2>
+            <p>Accessibility was considered across all three of my pages.</p>
+
+            <h3>Techniques Used:</h3>
+            <ul>
+                <li>Alt text — every image includes meaningful alternative text</li>
+                <li>Semantic HTML — &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;,
+                &lt;section&gt; and &lt;footer&gt; used correctly</li>
+                <li>SVG accessibility — each node has a &lt;title&gt; and an
+                aria-label describes the diagram</li>
+                <li>Keyboard navigation — sitemap nodes are focusable and show a
+                visible focus state</li>
+                <li>Colour contrast — dark blue and white give clear, readable text</li>
+            </ul>
+
+            <h3>Why This Matters:</h3>
+            <p>These choices make the pages usable for people who rely on screen readers
+            or a keyboard, ensuring the website is inclusive for everyone.</p>
+        </section>
+
+        <!-- SECTION 7 - JANET Compliance -->
+        <section id="janet">
+            <h2>JANET Compliance</h2>
+            <p>All pages I created comply with JANET regulations for web page publication.</p>
+
+            <h3>How Pages Comply:</h3>
+            <ul>
+                <li>Appropriate Content — all material is educational and relates to
+                Life Below Water; nothing offensive is included</li>
+                <li>External Resources — images are royalty-free and referenced;
+                no copyrighted material is used without permission</li>
+                <li>Academic Integrity — all text is original and written by me;
+                nothing is copied from the UN or other websites</li>
+                <li>Privacy — the profile page only stores answers in the browser
+                during the visit; no personal data is sent or saved to a server</li>
+                <li>Professional Conduct — the pages keep a respectful, professional tone</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 8 - Group Meetings -->
+        <section id="meetings">
+            <h2>Group Meetings and Contribution Log</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Meeting</th>
+                    <th>Date</th>
+                    <th>Format</th>
+                    <th>Objective</th>
+                    <th>Attended</th>
+                    <th>My Contribution</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>14 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Agree SDG and assign roles</td>
+                    <td>Yes</td>
+                    <td>Agreed to take responsibility for the User Profile
+                    and Sitemap pages</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>18 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Agree colour scheme and design</td>
+                    <td>Yes</td>
+                    <td>Supported the darkblue and deepskyblue palette and
+                    suggested the card-panel layout</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>22 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Share template and CSS with team</td>
+                    <td>Yes</td>
+                    <td>Received the shared template and confirmed I could
+                    build my pages on it</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>25 Jun 2026</td>
+                    <td>Hybrid</td>
+                    <td>Progress review</td>
+                    <td>Yes</td>
+                    <td>Completed the User Profile page and the JavaScript
+                    prompt logic</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>28 Jun 2026</td>
+                    <td>Online</td>
+                    <td>Content review</td>
+                    <td>Yes</td>
+                    <td>Finished the SVG Sitemap and my Ocean Conservation
+                    content page</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>01 Jul 2026</td>
+                    <td>Face-to-face</td>
+                    <td>Final check and validation</td>
+                    <td>Yes</td>
+                    <td>Completed my Page Editor and validated all my pages
+                    with the W3C tool</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- SECTION 9 - References -->
+        <section id="references">
+            <h2>References</h2>
+            <ul>
+                <li>Lecture Notes — 4COSC011W Web Design and Development,
+                IIT Sri Lanka, 2026</li>
+                <li>W3Schools — HTML, CSS and SVG Tutorials.
+                Available at: www.w3schools.com</li>
+                <li>MDN Web Docs — SVG and JavaScript reference.
+                Available at: developer.mozilla.org</li>
+                <li>Unsplash — Royalty free images.
+                Available at: www.unsplash.com</li>
+                <li>United Nations — Life Below Water (SDG 14).
+                Available at: www.un.org/sustainabledevelopment</li>
+                <li>W3C Validator — HTML Validation Tool.
+                Available at: validator.w3.org</li>
+            </ul>
+        </section>
+
+        <!-- GO TO TOP -->
+        <a href="#" id="top">↑ Top</a>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+    </footer>
+</body>
+</html>

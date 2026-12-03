@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>🐳OceanRise | 🙍User Profile</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- User Profile Page Specific CSS -->
+    <style>
+        /* 1. Page heading - readable over background image */
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            font-size: 52px;
+        }
+
+        /* 2. Intro paragraph readable over background */
+        .intro {
+            color: white;
+            text-align: center;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        /* 3. White panel that holds the whole profile builder */
+        .profile-panel {
+            background-color: rgba(255, 255, 255, 0.92);
+            border: 1px solid lightblue;
+            border-radius: 10px;
+            padding: 25px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* 4. Row of control buttons */
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* 5. Progress bar outer track */
+        .progress-track {
+            background-color: lightgray;
+            border-radius: 20px;
+            height: 26px;
+            overflow: hidden;
+            margin: 10px 0 6px 0;
+        }
+
+        /* 6. Progress bar inner fill - grows with completion */
+        #progressFill {
+            background-color: deepskyblue;
+            height: 100%;
+            width: 0%;
+            color: white;
+            font-size: 13px;
+            font-weight: bold;
+            text-align: center;
+            line-height: 26px;
+            transition: width 0.4s ease;
+        }
+
+        /* 7. Step counter text */
+        #stepCounter {
+            font-weight: bold;
+            color: darkblue;
+        }
+
+        /* 8. Each revealed profile step block */
+        .profile-step {
+            border: 1px solid lightblue;
+            border-radius: 8px;
+            padding: 12px 18px;
+            margin-top: 15px;
+            background-color: #f4fbff;
+        }
+
+        /* 9. Hidden helper - used to hide steps until completed */
+        .hidden {
+            display: none;
+        }
+
+        /* 10. Profile field rows */
+        .profile-step p {
+            color: black;
+            margin: 6px 0;
+        }
+
+        /* 11. Status message line */
+        #status {
+            font-style: italic;
+            color: darkblue;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ais.html">Action Simulator</a></li>
+                <li><a href="profile.html" class="active">User Profile</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>Build Your Ocean Profile</h1>
+        <p class="intro">
+            This page builds your profile step-by-step using JavaScript prompts (no HTML form).
+            You may skip any prompt or step and revisit skipped steps later to complete your profile.
+        </p>
+
+        <div class="profile-panel">
+
+            <!-- CONTROL BUTTONS -->
+            <div class="controls">
+                <button class="btn" onclick="startProfile()">Start / Continue</button>
+                <button class="btn" onclick="revisitStep(1)">Revisit Step 1</button>
+                <button class="btn" onclick="revisitStep(2)">Revisit Step 2</button>
+                <button class="btn" onclick="revisitStep(3)">Revisit Step 3</button>
+                <button class="btn" onclick="resetProfile()">Reset</button>
+            </div>
+
+            <!-- PROGRESS INDICATOR -->
+            <p><span id="stepCounter">0 of 9 prompts completed</span></p>
+            <div class="progress-track">
+                <div id="progressFill">0%</div>
+            </div>
+
+            <!-- STATUS MESSAGE -->
+            <p id="status">Click "Start / Continue" to begin building your profile.</p>
+
+            <!-- PROFILE OUTPUT AREA (hidden until steps are completed) -->
+            <div id="profileOutput">
+
+                <!-- Step 1: Basic Details -->
+                <div id="step1" class="profile-step hidden">
+                    <h3>Step 1 — Basic Details</h3>
+                    <p><strong>Name:</strong> <span id="out_name"></span></p>
+                    <p><strong>Username:</strong> <span id="out_username"></span></p>
+                    <p><strong>Local Area:</strong> <span id="out_area"></span></p>
+                </div>
+
+                <!-- Step 2: Ocean Interests -->
+                <div id="step2" class="profile-step hidden">
+                    <h3>Step 2 — Ocean Interests</h3>
+                    <p><strong>Favourite Marine Topic:</strong> <span id="out_topic"></span></p>
+                    <p><strong>Preferred Content:</strong> <span id="out_content"></span></p>
+                    <p><strong>Weekly Time for the Ocean:</strong> <span id="out_time"></span></p>
+                </div>
+
+                <!-- Step 3: Actions & Commitments -->
+                <div id="step3" class="profile-step hidden">
+                    <h3>Step 3 — Actions &amp; Commitments</h3>
+                    <p><strong>Action Already Taken:</strong> <span id="out_action"></span></p>
+                    <p><strong>My Pledge:</strong> <span id="out_pledge"></span></p>
+                    <p><strong>My Goal:</strong> <span id="out_goal"></span></p>
+                </div>
+
+                <!-- Confirmation shown at 100% -->
+                <div id="confirmation" class="profile-step hidden">
+                    <h3>🎉 Profile Complete!</h3>
+                    <p>Thank you for joining the OceanRise community and committing to protect Life Below Water.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+    </footer>
+
+    <!-- USER PROFILE JAVASCRIPT -->
+    <script>
+        /* ---------------------------------------------------------------
+           Profile data is stored in one object. Each key starts as null,
+           meaning "not yet answered / skipped". There are 9 prompts total
+           (3 steps x 3 prompts), used to calculate completion percentage.
+        --------------------------------------------------------------- */
+        var profile = {
+            name: null, username: null, area: null,      // Step 1
+            topic: null, content: null, time: null,       // Step 2
+            action: null, pledge: null, goal: null        // Step 3
+        };
+
+        // Which step to run next when "Start / Continue" is pressed
+        var currentStep = 1;
+
+        // Definition of each step: its fields and the prompt questions
+        var steps = {
+            1: [
+                { key: "name",    q: "STEP 1 - Basic Details\n\nWhat is your name? (Cancel to skip)" },
+                { key: "username", q: "STEP 1 - Basic Details\n\nChoose a username: (Cancel to skip)" },
+                { key: "area",     q: "STEP 1 - Basic Details\n\nWhat is your local area / town? (Cancel to skip)" }
+            ],
+            2: [
+                { key: "topic",   q: "STEP 2 - Ocean Interests\n\nFavourite marine topic? (e.g. coral reefs, whales) (Cancel to skip)" },
+                { key: "content", q: "STEP 2 - Ocean Interests\n\nPreferred content type? (articles / videos / infographics) (Cancel to skip)" },
+                { key: "time",    q: "STEP 2 - Ocean Interests\n\nHow much time per week can you give the ocean cause? (Cancel to skip)" }
+            ],
+            3: [
+                { key: "action", q: "STEP 3 - Actions & Commitments\n\nOne ocean-friendly action you already take? (Cancel to skip)" },
+                { key: "pledge", q: "STEP 3 - Actions & Commitments\n\nWrite a short pledge to protect the ocean: (Cancel to skip)" },
+                { key: "goal",   q: "STEP 3 - Actions & Commitments\n\nWhat is your personal SDG 14 goal? (Cancel to skip)" }
+            ]
+        };
+
+        /* Run one step: ask each of its prompts, store answers, then update
+           the display. prompt() returns null on Cancel (a skip) - we only
+           store non-empty answers. */
+        function runStep(stepNumber) {
+            var fields = steps[stepNumber];
+            for (var i = 0; i < fields.length; i++) {
+                var answer = prompt(fields[i].q);
+                // Store only if the user typed something (skip keeps it null)
+                if (answer !== null && answer.trim() !== "") {
+                    profile[fields[i].key] = answer.trim();
+                }
+            }
+            renderProfile();
+            updateProgress();
+        }
+
+        /* "Start / Continue" moves through steps 1 -> 2 -> 3 in order. */
+        function startProfile() {
+            if (currentStep > 3) {
+                document.getElementById("status").textContent =
+                    "All steps done. Use the Revisit buttons to fill any skipped prompts.";
+                return;
+            }
+            runStep(currentStep);
+            currentStep++;
+            if (currentStep <= 3) {
+                document.getElementById("status").textContent =
+                    "Saved. Click Start / Continue for the next step, or revisit any step.";
+            } else {
+                document.getElementById("status").textContent =
+                    "All steps visited. You can revisit any step to add skipped details.";
+            }
+        }
+
+        /* Revisit a specific step at any time (e.g. to fill skipped answers). */
+        function revisitStep(stepNumber) {
+            runStep(stepNumber);
+            document.getElementById("status").textContent =
+                "Step " + stepNumber + " updated.";
+        }
+
+        /* Show each step block only if at least one of its fields is filled,
+           and write the stored values into the page using DOM manipulation. */
+        function renderProfile() {
+            // Step 1
+            setField("out_name", profile.name);
+            setField("out_username", profile.username);
+            setField("out_area", profile.area);
+            toggleStep("step1", profile.name || profile.username || profile.area);
+
+            // Step 2
+            setField("out_topic", profile.topic);
+            setField("out_content", profile.content);
+            setField("out_time", profile.time);
+            toggleStep("step2", profile.topic || profile.content || profile.time);
+
+            // Step 3
+            setField("out_action", profile.action);
+            setField("out_pledge", profile.pledge);
+            setField("out_goal", profile.goal);
+            toggleStep("step3", profile.action || profile.pledge || profile.goal);
+        }
+
+        /* Write a value into a span; blank fields show a subtle placeholder. */
+        function setField(id, value) {
+            document.getElementById(id).textContent =
+                (value === null || value === undefined) ? "— (skipped)" : value;
+        }
+
+        /* Add/remove the .hidden class to reveal a step block. */
+        function toggleStep(id, shouldShow) {
+            var el = document.getElementById(id);
+            if (shouldShow) {
+                el.classList.remove("hidden");
+            } else {
+                el.classList.add("hidden");
+            }
+        }
+
+        /* Count how many of the 9 fields are filled and update the bar/counter.
+           Shows the confirmation block only at 100%. */
+        function updateProgress() {
+            var keys = ["name","username","area","topic","content","time","action","pledge","goal"];
+            var filled = 0;
+            for (var i = 0; i < keys.length; i++) {
+                if (profile[keys[i]] !== null) {
+                    filled++;
+                }
+            }
+            var percent = Math.round((filled / keys.length) * 100);
+
+            var fill = document.getElementById("progressFill");
+            fill.style.width = percent + "%";
+            fill.textContent = percent + "%";
+
+            document.getElementById("stepCounter").textContent =
+                filled + " of 9 prompts completed";
+
+            toggleStep("confirmation", filled === keys.length);
+        }
+
+        /* Clear everything back to the starting state. */
+        function resetProfile() {
+            for (var key in profile) {
+                profile[key] = null;
+            }
+            currentStep = 1;
+            renderProfile();
+            updateProgress();
+            document.getElementById("status").textContent =
+                "Profile reset. Click Start / Continue to begin again.";
+        }
+    </script>
+</body>
+</html>

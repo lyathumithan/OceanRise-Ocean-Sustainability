@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Rise - Action Impact Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ais.css">
+
+    <style>
+        /* Section heading - same style as home page */
+        section h2 {
+            color: white;
+            background-color: rgba(0, 0, 100, 0.6);
+            padding: 10px 20px;
+            border-radius: 8px;
+            display: inline-block;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            font-size: 24px;
+        }
+
+
+        /* Subtitle text */
+        .p1 {
+            color: white;
+            background-color: rgba(0, 0, 100, 0.5);
+            padding: 6px 16px;
+            border-radius: 6px;
+            display: table;
+        }
+    </style>
+</head>
+
+<body id="aisBody">
+
+    <header>
+    <a href="home.html" class="logo-text">OceanRise</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="ais.html" class="active">Action Simulator</a></li>
+<li><a href="profile.html">User Profile</a></li>
+<li><a href="team.html">Team</a></li>
+<li><a href="sitemap.html">Sitemap</a></li>
+<li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+
+            <h2>Pick your actions</h2>
+
+            <p class="p1">
+                Sea levels are rising and ocean life is under pressure.
+                Choose the actions below that you would realistically take.
+                Each one shows how much impact it has.
+            </p>
+
+            <div class="cards" id="cardContainer">
+
+                <div class="card" data-impact="3">
+                    <img src="images/clean.jpg"
+                        alt="Volunteers picking up plastic litter on a beach">
+
+                    <h3>Join a beach clean-up</h3>
+
+                    <p>Remove plastic waste before it reaches the sea.</p>
+
+                    <p><strong>Impact points: 3</strong></p>
+                </div>
+
+                <div class="card" data-impact="2">
+                    <img src="images/plastic.jpg"
+                        alt="A reusable water bottle next to a sink">
+
+                    <h3>Cut single-use plastic</h3>
+
+                    <p>Swap disposable bottles and bags for reusable ones.</p>
+
+                    <p><strong>Impact points: 2</strong></p>
+                </div>
+
+                <div class="card" data-impact="4">
+                    <img src="images/seafood.jpg"
+                        alt="A market stall selling sustainably sourced fish">
+
+                    <h3>Choose sustainable seafood</h3>
+
+                    <p>Buy fish certified from responsibly managed stocks.</p>
+
+                    <p><strong>Impact points: 4</strong></p>
+                </div>
+
+                <div class="card" data-impact="2">
+                    <img src="images/carbon.jpg"
+                        alt="A bicycle parked next to a bus stop">
+
+                    <h3>Lower your carbon footprint</h3>
+
+                    <p>Walk, cycle or use public transport to reduce emissions warming the ocean.</p>
+
+                    <p><strong>Impact points: 2</strong></p>
+                </div>
+
+                <div class="card" data-impact="1">
+                    <img src="images/charity.jpg"
+                        alt="A person sharing information on a laptop">
+
+                    <h3>Raise awareness</h3>
+
+                    <p>Share one fact about ocean rise with a friend or online.</p>
+
+                    <p><strong>Impact points: 1</strong></p>
+                </div>
+
+                <div class="card" data-impact="5">
+                    <img src="images/marine_charity.jpg"
+                        alt="Hands passing a donation into a collection jar">
+
+                    <h3>Support a marine charity</h3>
+
+                    <p>Donate time or money to an ocean conservation project.</p>
+
+                    <p><strong>Impact points: 5</strong></p>
+                </div>
+
+            </div>
+
+            <div id="feedback">
+                <p>Selected actions: <span id="selectedCount">0</span></p>
+                <p>Impact score: <span id="impactScore">0</span></p>
+                <p>Impact level: <span id="impactLevel">None yet - select an action</span></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-section">
+            <h4>OceanRise</h4>
+            <p>Life Below Water</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Page Editors</h4>
+            <a href="pageEditor_ST1.html">Student 1</a>
+            <a href="pageEditor_ST2.html">Student 2</a>
+            <a href="pageEditor_ST3.html">Student 3</a>
+            <a href="pageEditor_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Content Pages</h4>
+            <a href="content_ST1.html">Content - ST1</a>
+            <a href="content_ST2.html">Content - ST2</a>
+            <a href="content_ST3.html">Content - ST3</a>
+            <a href="content_ST4.html">Content - ST4</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Validation</h4>
+            <a href="validation_ST1.html">Student 1</a>
+            <a href="validation_ST2.html">Student 2</a>
+            <a href="validation_ST3.html">Student 3</a>
+            <a href="validation_ST4.html">Student 4</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 OceanRise</span>
+            <span>Life Below Water</span>
+        </div>
+
+    </footer>
+
+    <script src="ais.js"></script>
+
+</body>
+
+</html>
